@@ -6,7 +6,7 @@ Programa de escritorio para el análisis contingencial.
 
 Página pública del programa de escritorio Mediara AK (análisis contingencial). Está hecha con [Astro](https://astro.build) para publicarse en GitHub Pages en este repositorio.
 
-URL prevista: `https://brandtostado-cmd.github.io/Mediara-AK/`
+URL prevista: `https://mediara-ak.github.io/Mediara-AK/`
 
 ## Cómo verla en tu computadora
 

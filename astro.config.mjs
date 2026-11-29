@@ -1,8 +1,8 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// GitHub Pages: https://brandtostado-cmd.github.io/Mediara-AK/
+// GitHub Pages: https://mediara-ak.github.io/Mediara-AK/
 export default defineConfig({
-  site: 'https://brandtostado-cmd.github.io',
+  site: 'https://mediara-ak.github.io',
   base: '/Mediara-AK/',
 });
