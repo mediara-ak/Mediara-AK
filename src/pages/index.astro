@@ -1,0 +1,317 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import shotInicio from '../assets/capturas/inicio.png';
+import shotExpediente from '../assets/capturas/expediente.png';
+import shotAnalisis from '../assets/capturas/analisis.png';
+import shotHerramientas from '../assets/capturas/herramientas.png';
+import shotVisualizador from '../assets/capturas/visualizador.png';
+
+const email = 'rincondelostdahchosos@gmail.com';
+---
+
+<Layout>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="t-hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">Programa de escritorio</p>
+          <h1 id="t-hero">Análisis contingencial en tu computadora.</h1>
+          <p class="hero-lead">
+            Programa de escritorio para aplicar la metodología del análisis contingencial en el ámbito profesional, siguiendo paso a paso el orden del libro de María de Lourdes Rodríguez Campuzano (UNAM, 2023).
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#descarga">Descargar</a>
+            <a class="btn btn-ghost" href="#videos">Ver videos demostrativos</a>
+          </div>
+        </div>
+        <figure class="hero-shot">
+          <Image
+            src={shotInicio}
+            alt="Pantalla de Inicio de Mediara AK, con acceso al expediente y a las herramientas del programa."
+            widths={[640, 960, 1280, 1920]}
+            sizes="(max-width: 900px) 100vw, 50vw"
+            quality={85}
+            loading="eager"
+            fetchpriority="high"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="que-es" aria-labelledby="t-que">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">El programa</p>
+          <h2 id="t-que">Qué es y para quién</h2>
+          <p>Una herramienta local diseñada para acompañar el registro y la lectura metodológica del expediente clínico.</p>
+        </div>
+        <div class="split-2">
+          <article class="card">
+            <p class="card-label">Qué es</p>
+            <h3>Un programa de escritorio</h3>
+            <p>
+              Un programa de escritorio para trabajar el análisis contingencial siguiendo el libro de María de Lourdes Rodríguez Campuzano (UNAM, 2023): <em>El análisis contingencial. Metodología para el ámbito profesional</em>.
+            </p>
+            <p>
+              Trabajas en el expediente, en tu computadora: no es una consulta en línea.
+            </p>
+          </article>
+          <article class="card">
+            <p class="card-label">Destinatarios</p>
+            <h3>Para quién</h3>
+            <p>
+              Para psicólogos que aplican esta metodología en el ámbito profesional. El programa acompaña el trabajo con expedientes individuales o de pareja, en el orden de las fases del libro.
+            </p>
+            <p>
+              No sustituye al criterio del psicólogo ni al texto del libro: organiza el registro, la lectura y las herramientas de apoyo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="modulos" aria-labelledby="t-mod">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">El trabajo en el expediente</p>
+          <h2 id="t-mod">Qué hace el programa</h2>
+          <p>Los módulos de Análisis siguen el orden del libro. Cada microcontingencia lleva, a partir de ella, las fases que le corresponden.</p>
+        </div>
+        <div class="module-grid">
+          <article class="module-card">
+            <p class="module-num">01</p>
+            <h3>Microcontingencia</h3>
+            <p>Primera fase del análisis. Registras la microcontingencia del usuario directamente en la estructura de la Tabla 5.1 del programa.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-num">02</p>
+            <h3>Macrocontingencia</h3>
+            <p>Se liga a una microcontingencia ya guardada (Figura 6.1) para continuar el análisis en esta fase.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-num">03</p>
+            <h3>Génesis</h3>
+            <p>Recorres la génesis de la situación de estudio, incluida la circunstancia de no-problema, según el orden del libro.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-num">04</p>
+            <h3>Análisis de soluciones</h3>
+            <p>Es la sección 4 de cada microcontingencia: el análisis de soluciones, con lo que el programa ya trae de esta fase.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-num">05</p>
+            <h3>Planeación e intervención</h3>
+            <p>Diseñas y das seguimiento a la intervención. Incluye la Guía de evaluación de cambios (Tabla 9.3).</p>
+          </article>
+        </div>
+        <div class="support-row">
+          <article class="support-card">
+            <p class="card-label">Seguimiento por sesión</p>
+            <h3>Visualizador Gráfico</h3>
+            <p>Gráficos de línea base, intervención y mantenimiento, con los valores registrados de cada sesión.</p>
+          </article>
+          <article class="support-card">
+            <p class="card-label">Guía de consulta</p>
+            <h3>Biblioteca de técnicas</h3>
+            <p>Técnicas conocidas, con objetivo, pasos y ejemplo, disponibles como guía de consulta rápida.</p>
+          </article>
+          <article class="support-card">
+            <p class="card-label">Elena · Mateo y Andrea</p>
+            <h3>Ejemplos integrados</h3>
+            <p>El programa trae casos de ejemplo (Elena; Mateo y Andrea) para recorrer el análisis sin usar un expediente real.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capturas" aria-labelledby="t-cap">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">El programa en pantalla</p>
+          <h2 id="t-cap">Capturas</h2>
+          <p>Una vista de Inicio, el expediente, el análisis y las herramientas de apoyo.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot">
+            <a href={shotInicio.src} target="_blank" rel="noopener noreferrer">
+              <Image
+                src={shotInicio}
+                alt="Pantalla de Inicio de Mediara AK, con acceso al expediente y a las herramientas del programa."
+                widths={[640, 960, 1280, 1920]}
+                sizes="100vw"
+            quality={85}
+              />
+            </a>
+            <figcaption>
+              <h3>Inicio</h3>
+              <p>La pantalla de entrada al expediente y a las herramientas del programa.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href={shotExpediente.src} target="_blank" rel="noopener noreferrer">
+              <Image
+                src={shotExpediente}
+                alt="Ficha de datos del expediente de un usuario de ejemplo en Mediara AK."
+                widths={[640, 960, 1280]}
+                sizes="(max-width: 720px) 100vw, 50vw"
+            quality={85}
+              />
+            </a>
+            <figcaption>
+              <h3>Expediente</h3>
+              <p>El trabajo se hace en el expediente, en tu computadora.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href={shotAnalisis.src} target="_blank" rel="noopener noreferrer">
+              <Image
+                src={shotAnalisis}
+                alt="Sección de Análisis en la fase de planeación e intervención, con las pestañas de microcontingencia, macrocontingencia, génesis, soluciones e intervención."
+                widths={[640, 960, 1280]}
+                sizes="(max-width: 720px) 100vw, 50vw"
+            quality={85}
+              />
+            </a>
+            <figcaption>
+              <h3>Análisis</h3>
+              <p>Las fases siguen el orden del libro, de la microcontingencia a la planeación e intervención.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href={shotHerramientas.src} target="_blank" rel="noopener noreferrer">
+              <Image
+                src={shotHerramientas}
+                alt="Pantalla de herramientas de apoyo, con entrada al Visualizador Gráfico y a la biblioteca de técnicas."
+                widths={[640, 960, 1280]}
+                sizes="(max-width: 720px) 100vw, 50vw"
+            quality={85}
+              />
+            </a>
+            <figcaption>
+              <h3>Herramientas de apoyo</h3>
+              <p>Recursos integrados para graficar sesiones, consultar técnicas y explorar casos.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href={shotVisualizador.src} target="_blank" rel="noopener noreferrer">
+              <Image
+                src={shotVisualizador}
+                alt="Visualizador Gráfico con las fases de línea base, intervención y mantenimiento, y los valores de cada sesión."
+                widths={[640, 960, 1280]}
+                sizes="(max-width: 720px) 100vw, 50vw"
+            quality={85}
+              />
+            </a>
+            <figcaption>
+              <h3>Visualizador Gráfico</h3>
+              <p>Línea base, intervención y mantenimiento, con los valores registrados de cada sesión.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="shot-note">Las capturas son de una copia de demostración, con datos ficticios.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="videos" aria-labelledby="t-vid">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Recorridos</p>
+          <h2 id="t-vid">Videos demostrativos</h2>
+          <p>Pronto subiremos recorridos cortos del programa. Mientras tanto, cada espacio deja listo el marco 16:9 para insertar el video.</p>
+        </div>
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-frame">
+              <div>
+                <span class="play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"></path></svg>
+                </span>
+                <strong>Próximamente</strong>
+                <span>Espacio listo para insertar YouTube</span>
+              </div>
+            </div>
+            <div class="video-body">
+              <h3>Recorrido del programa</h3>
+              <p>Una vista general de Inicio, el expediente y las secciones principales.</p>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-frame">
+              <div>
+                <span class="play-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"></path></svg>
+                </span>
+                <strong>Próximamente</strong>
+                <span>Espacio listo para insertar YouTube</span>
+              </div>
+            </div>
+            <div class="video-body">
+              <h3>El Visualizador gráfico</h3>
+              <p>Cómo se marcan las fases y se anotan los valores de cada sesión.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="principios" aria-labelledby="t-pri">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Cómo está pensado</p>
+          <h2 id="t-pri">Principios del programa</h2>
+          <p>Tres definiciones metodológicas y técnicas que rigen la estructura del expediente.</p>
+        </div>
+        <div class="principle-grid">
+          <article class="card">
+            <p class="card-label">Expediente</p>
+            <h3>Registra usuarios, no pacientes</h3>
+            <p>En el programa se habla de «usuario». El expediente se registra a nombre de un usuario, no de un paciente.</p>
+          </article>
+          <article class="card">
+            <p class="card-label">Alcance</p>
+            <h3>No formula diagnósticos</h3>
+            <p>El programa no formula diagnósticos. Organiza el análisis contingencial; no etiqueta a la persona.</p>
+          </article>
+          <article class="card">
+            <p class="card-label">Privacidad</p>
+            <h3>Datos cifrados en tu computadora</h3>
+            <p>Los datos se quedan en tu computadora y se guardan cifrados. Esta página no recoge información del expediente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="descarga" aria-labelledby="t-des">
+      <div class="container">
+        <div class="download-box">
+          <div class="download-copy">
+            <p class="version-pill">Versión 1.25</p>
+            <h2 id="t-des">Descarga y actualizaciones</h2>
+            <p>
+              El programa se instala en tu computadora. Cuando la descarga pública esté lista, este botón llevará al archivo o a la página de actualización. En la pantalla de Inicio del programa también aparecerá un aviso si hay una versión nueva (cuando esa revisión esté configurada).
+            </p>
+            <ul class="reqs">
+              <li><strong>Requisitos:</strong> Windows.</li>
+            </ul>
+          </div>
+          <div class="download-action">
+            <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&id=1fZw-g7l7T9b_T0umgNn1OgxLNqv7DFrt" rel="noopener">Descargar el programa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto" aria-labelledby="t-con">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 id="t-con">Contacto</h2>
+            <p>Si tienes dudas sobre el programa, escríbenos.</p>
+          </div>
+          <a class="btn btn-on-purple" href={`mailto:${email}`}>{email}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>

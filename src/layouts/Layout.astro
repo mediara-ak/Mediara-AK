@@ -1,0 +1,110 @@
+---
+import '../styles/global.css';
+import wordmark from '../assets/wordmark.png';
+import icon from '../assets/icon.png';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Mediara AK · Análisis contingencial',
+  description = 'Programa de escritorio para aplicar la metodología del análisis contingencial en el ámbito profesional, siguiendo el libro de María de Lourdes Rodríguez Campuzano (UNAM, 2023).',
+} = Astro.props;
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const site = import.meta.env.SITE ?? 'https://brandtostado-cmd.github.io';
+const canonical = new URL(base, site).href;
+const ogImage = new URL(`${base}og.png`, site).href;
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#4A2A79" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="icon" href={`${base}favicon.ico`} sizes="any" />
+    <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={base}>
+          <img class="brand-mark" src={icon.src} alt="" width={icon.width} height={icon.height} />
+          <img class="brand-wordmark" src={wordmark.src} alt="Mediara AK" width={wordmark.width} height={wordmark.height} />
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="menu-principal"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span></span>
+        </button>
+        <nav class="nav" id="menu-principal" aria-label="Navegación principal">
+          <a class="nav-link" href="#que-es">Qué es</a>
+          <a class="nav-link" href="#modulos">Módulos</a>
+          <a class="nav-link" href="#capturas">Capturas</a>
+          <a class="nav-link" href="#videos">Videos</a>
+          <a class="nav-link" href="#principios">Principios</a>
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </nav>
+        <a class="btn btn-primary btn-sm header-cta" href="#descarga">Descargar</a>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-ref">
+          Rodríguez Campuzano, M. L. (2023). <em>El análisis contingencial. Metodología para el ámbito profesional.</em> UNAM.
+        </p>
+        <p class="fineprint">
+          Programa de escritorio Mediara AK. Esta página es informativa y no forma parte del libro.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const btn = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('menu-principal');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const open = nav.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+        });
+        nav.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            nav.classList.remove('is-open');
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-label', 'Abrir menú');
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
