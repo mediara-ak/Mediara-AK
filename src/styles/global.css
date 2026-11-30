@@ -5,6 +5,9 @@
   --purple-soft: #f3eef8;
   --coral: #da6a5d;
   --coral-dark: #c45548;
+  --gold: #f0c14b;
+  --gold-deep: #e0ad2e;
+  --gold-ink: #2a2140;
   --gray: #b4b3b5;
   --ink: #2a2140;
   --ink-muted: #5c5668;
@@ -455,10 +458,7 @@ h3 {
 
 /* Download */
 .download-box {
-  display: grid;
-  grid-template-columns: 1.3fr 0.9fr;
-  gap: 2rem;
-  align-items: center;
+  display: block;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -467,6 +467,14 @@ h3 {
 }
 .download-box h2 { margin-bottom: 0.6rem; }
 .download-box > .download-copy p { margin: 0; color: var(--ink-muted); }
+.download-copy a:not(.btn) {
+  color: var(--purple);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.download-copy a:not(.btn):hover { color: var(--purple-deep); }
+.reqs-lead { margin: 1rem 0 0.15rem !important; color: var(--ink) !important; font-weight: 600; }
 .version-pill {
   display: inline-flex;
   align-items: center;
@@ -488,7 +496,12 @@ h3 {
 }
 .reqs li { padding: 0.15rem 0; }
 .reqs strong { color: var(--ink); font-weight: 600; }
-.download-action { text-align: center; }
+.download-action { text-align: left; margin: 1.15rem 0 0; }
+.download-action .btn {
+  min-height: 3.15rem;
+  padding: 0.8rem 1.7rem;
+  font-size: 1.05rem;
+}
 .todo-note {
   margin: 0.75rem 0 0;
   font-size: 0.88rem;
@@ -510,21 +523,30 @@ h3 {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
-  margin-top: 1.25rem;
+  gap: 1.4rem;
+  margin-top: 1.5rem;
   background: var(--purple-soft);
-  border: 1px solid #e4dbed;
+  border: 2px solid #cbb6e0;
   border-radius: var(--radius-lg);
-  padding: clamp(1.2rem, 2.5vw, 1.75rem) clamp(1.4rem, 3vw, 2.2rem);
+  padding: clamp(1.5rem, 3.2vw, 2.15rem) clamp(1.5rem, 3.2vw, 2.4rem);
 }
 .donate-box h2 {
-  font-size: clamp(1.25rem, 2vw, 1.5rem);
-  margin-bottom: 0.35rem;
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  margin-bottom: 0.4rem;
 }
 .donate-box p {
   margin: 0;
   color: var(--ink-muted);
   max-width: 36rem;
+  font-size: 1.05rem;
+}
+.btn-donate {
+  min-height: 3.5rem;
+  padding: 0.95rem 2.15rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(74, 42, 121, 0.22);
 }
 
 /* Contact */
@@ -541,6 +563,46 @@ h3 {
 }
 .contact-box h2 { color: #fff; margin-bottom: 0.4rem; }
 .contact-box p { margin: 0; color: rgba(255, 255, 255, 0.86); max-width: 36rem; }
+
+/* Instagram */
+.instagram-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  background: var(--gold);
+  color: var(--gold-ink);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.2vw, 2.15rem) clamp(1.5rem, 3.2vw, 2.4rem);
+}
+.instagram-box h2 {
+  color: var(--gold-ink);
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+}
+.instagram-box p { margin: 0; color: var(--gold-ink); max-width: 38rem; }
+.ig-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--purple-deep);
+}
+.btn-on-yellow {
+  background: var(--purple);
+  color: #fff;
+  min-height: 3.15rem;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.btn-on-yellow:hover {
+  background: var(--purple-deep);
+  color: #fff;
+}
 .btn-on-purple {
   background: #fff;
   color: var(--purple-deep);
@@ -634,6 +696,8 @@ h3 {
 @media (max-width: 420px) {
   .hero-actions { flex-direction: column; }
   .hero-actions .btn { width: 100%; }
-  .donate-box .btn { width: 100%; }
+  .donate-box .btn,
+  .instagram-box .btn,
+  .download-action .btn { width: 100%; }
 }
 .gap-bottom { margin: 0 0 1.5rem; }

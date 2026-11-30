@@ -32,5 +32,5 @@ Si más adelante el código del programa vive en el mismo repo, este sitio puede
 
 ## Pendiente (TODO)
 
-- Pegar el enlace público de descarga en `src/pages/index.astro` (busca el comentario `TODO` en la sección Descarga). El botón todavía apunta a `#`.
+- El botón de descarga apunta al instalador en Google Drive (`Mediara-AK-Setup-v1.29.exe`). Si se publica un instalador nuevo, actualizar ese enlace.
 - Insertar los dos videos de YouTube cuando estén publicados (secciones «Recorrido del programa» y «El Visualizador gráfico»).

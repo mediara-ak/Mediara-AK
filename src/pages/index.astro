@@ -51,7 +51,10 @@ const email = 'rincondelostdahchosos@gmail.com';
             <p class="card-label">Qué es</p>
             <h3>Un programa de escritorio</h3>
             <p>
-              Un programa de escritorio para trabajar el análisis contingencial siguiendo el libro de María de Lourdes Rodríguez Campuzano (UNAM, 2023): <em>El análisis contingencial. Metodología para el ámbito profesional</em>.
+              Mediara AK sirve para mejorar el análisis contingencial y hacerlo de forma visual, siguiendo el libro de María de Lourdes Rodríguez Campuzano (UNAM, 2023): <em>El análisis contingencial. Metodología para el ámbito profesional</em>. En el expediente recorres las fases del análisis (microcontingencia, macrocontingencia, génesis, análisis de soluciones, y planeación e intervención) y te apoyas en el Visualizador gráfico y el Mapa de relaciones.
+            </p>
+            <p>
+              También es un programa administrativo: puedes elaborar y enviar al usuario el contrato terapéutico, el consentimiento informado y la constancia de finalización; consultar metodologías y técnicas de intervención de otras tradiciones psicológicas en la Biblioteca de técnicas (análisis conductual aplicado, terapia de conducta, cognitivo-conductual, contextual, entre otras); generar la formulación de caso y el expediente clínico; y hacer respaldos cifrados en tu computadora o en una memoria USB.
             </p>
             <p>
               Trabajas en el expediente, en tu computadora: no es una consulta en línea.
@@ -117,9 +120,9 @@ const email = 'rincondelostdahchosos@gmail.com';
             <p>Técnicas conocidas, con objetivo, pasos y ejemplo, disponibles como guía de consulta rápida.</p>
           </article>
           <article class="support-card">
-            <p class="card-label">Elena · Mateo y Andrea</p>
-            <h3>Ejemplos integrados</h3>
-            <p>El programa trae casos de ejemplo (Elena; Mateo y Andrea) para recorrer el análisis sin usar un expediente real.</p>
+            <p class="card-label">NOM-004-SSA3-2012</p>
+            <h3>Registro del expediente clínico</h3>
+            <p>Hay un apartado, «NOM expediente», para registrar el caso conforme a la NOM-004-SSA3-2012 y tener un registro de acuerdo con lo que marca la ley. En Informes puedes exportar el expediente NOM-004.</p>
           </article>
         </div>
       </div>
@@ -286,17 +289,22 @@ const email = 'rincondelostdahchosos@gmail.com';
       <div class="container">
         <div class="download-box">
           <div class="download-copy">
-            <p class="version-pill">Versión 1.25</p>
             <h2 id="t-des">Descarga y actualizaciones</h2>
             <p>
-              El programa se instala en tu computadora. Cuando la descarga pública esté lista, este botón llevará al archivo o a la página de actualización. En la pantalla de Inicio del programa también aparecerá un aviso si hay una versión nueva (cuando esa revisión esté configurada).
+              Puedes descargar el programa directamente desde <a href="https://drive.google.com/uc?export=download&id=1fZw-g7l7T9b_T0umgNn1OgxLNqv7DFrt" rel="noopener">este enlace</a> (instalador para Windows). Cuando ya lo tengas instalado, en la pantalla de Inicio puedes usar «Actualizar» si hay una versión nueva. Las versiones también se publican en <a href="https://github.com/mediara-ak/Mediara-AK/releases/latest" rel="noopener">la página de versiones de GitHub</a>.
             </p>
+            <div class="download-action">
+              <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&id=1fZw-g7l7T9b_T0umgNn1OgxLNqv7DFrt" rel="noopener">Descargar el programa</a>
+            </div>
+            <p class="reqs-lead">Los requisitos son los siguientes:</p>
             <ul class="reqs">
-              <li><strong>Requisitos:</strong> Windows.</li>
+              <li><strong>Sistema:</strong> Windows 10 u 11 de 64 bits (x64).</li>
+              <li><strong>Microsoft Edge WebView2:</strong> hace falta para abrir la ventana del programa. Si no está instalado, el instalador te avisa y puede llevarte a descargarlo de Microsoft.</li>
+              <li><strong>Python:</strong> no hace falta instalarlo por separado; el programa lo trae incluido.</li>
+              <li><strong>Espacio en disco:</strong> el instalador pesa unos 34 MB; la instalación ocupa alrededor de 160 MB, más lo que usen tus expedientes y respaldos.</li>
+              <li><strong>Internet:</strong> para descargar e instalar, para actualizar y, si lo usas, para enviar al usuario el contrato terapéutico, el consentimiento informado o la constancia. El trabajo con el expediente se hace en tu computadora.</li>
+              <li><strong>Permisos:</strong> no pide permisos de administrador; se instala en la carpeta del usuario.</li>
             </ul>
-          </div>
-          <div class="download-action">
-            <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&id=1fZw-g7l7T9b_T0umgNn1OgxLNqv7DFrt" rel="noopener">Descargar el programa</a>
           </div>
         </div>
         <div class="donate-box" role="region" aria-labelledby="t-don">
@@ -305,7 +313,7 @@ const email = 'rincondelostdahchosos@gmail.com';
             <p>Apóyanos con una donación. Nos ayuda a seguir manteniendo el programa.</p>
           </div>
           <a
-            class="btn btn-primary"
+            class="btn btn-primary btn-donate"
             href="https://www.paypal.com/donate/?hosted_button_id=M79GHP76D4Y6N"
             target="_blank"
             rel="noopener noreferrer"
@@ -322,6 +330,19 @@ const email = 'rincondelostdahchosos@gmail.com';
             <p>Si tienes dudas sobre el programa, escríbenos.</p>
           </div>
           <a class="btn btn-on-purple" href={`mailto:${email}`}>{email}</a>
+        </div>
+        <div class="instagram-box" role="region" aria-labelledby="t-ig">
+          <div>
+            <p class="ig-kicker">Interconducteams</p>
+            <h2 id="t-ig">Estamos en Instagram</h2>
+            <p>Síguenos en la cuenta de Interconducteams para novedades y conversación sobre el programa.</p>
+          </div>
+          <a
+            class="btn btn-on-yellow"
+            href="https://www.instagram.com/interconducteams/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Ir a Instagram</a>
         </div>
       </div>
     </section>
