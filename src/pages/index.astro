@@ -8,6 +8,8 @@ import shotHerramientas from '../assets/capturas/herramientas.png';
 import shotVisualizador from '../assets/capturas/visualizador.png';
 
 const email = 'rincondelostdahchosos@gmail.com';
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 ---
 
 <Layout>
@@ -332,17 +334,40 @@ const email = 'rincondelostdahchosos@gmail.com';
           <a class="btn btn-on-purple" href={`mailto:${email}`}>{email}</a>
         </div>
         <div class="instagram-box" role="region" aria-labelledby="t-ig">
-          <div>
+          <div class="instagram-main">
             <p class="ig-kicker">Interconducteams</p>
             <h2 id="t-ig">Estamos en Instagram</h2>
             <p>Síguenos en la cuenta de Interconducteams para novedades y conversación sobre el programa.</p>
+            <div class="instagram-actions">
+              <a
+                class="btn btn-on-yellow"
+                href="https://www.instagram.com/interconducteams/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Ir a Instagram</a>
+              <a
+                class="btn btn-on-yellow-alt"
+                href="https://laboratorio-er.github.io/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Laboratorio E↔R</a>
+            </div>
           </div>
-          <a
-            class="btn btn-on-yellow"
-            href="https://www.instagram.com/interconducteams/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >Ir a Instagram</a>
+          <div class="phanphy-wrap">
+            <picture>
+              <source
+                srcset={`${base}phanphy-saludo.webp`}
+                type="image/webp"
+                media="(prefers-reduced-motion: no-preference)"
+              />
+              <img
+                src={`${base}phanphy-saludo.png`}
+                alt="Phanphy saludando"
+                width="240"
+                height="263"
+              />
+            </picture>
+          </div>
         </div>
       </div>
     </section>

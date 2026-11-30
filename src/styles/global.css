@@ -564,18 +564,25 @@ h3 {
 .contact-box h2 { color: #fff; margin-bottom: 0.4rem; }
 .contact-box p { margin: 0; color: rgba(255, 255, 255, 0.86); max-width: 36rem; }
 
-/* Instagram */
+/* Instagram + Laboratorio + Phanphy */
+#contacto { padding-bottom: 4.25rem; overflow: visible; }
 .instagram-box {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  flex-wrap: nowrap;
+  align-items: flex-end;
   justify-content: space-between;
-  gap: 1.25rem;
+  gap: 1rem 1.25rem;
   margin-top: 1.25rem;
   background: var(--gold);
   color: var(--gold-ink);
   border-radius: var(--radius-lg);
-  padding: clamp(1.5rem, 3.2vw, 2.15rem) clamp(1.5rem, 3.2vw, 2.4rem);
+  padding: clamp(1.4rem, 3vw, 2rem) 0.4rem 0 clamp(1.5rem, 3.2vw, 2.4rem);
+  overflow: visible;
+}
+.instagram-main {
+  flex: 1 1 16rem;
+  min-width: 0;
+  padding: 0 0 1.5rem;
 }
 .instagram-box h2 {
   color: var(--gold-ink);
@@ -591,6 +598,12 @@ h3 {
   text-transform: uppercase;
   color: var(--purple-deep);
 }
+.instagram-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.05rem;
+}
 .btn-on-yellow {
   background: var(--purple);
   color: #fff;
@@ -602,6 +615,31 @@ h3 {
 .btn-on-yellow:hover {
   background: var(--purple-deep);
   color: #fff;
+}
+.btn-on-yellow-alt {
+  background: #fff;
+  color: var(--purple-deep);
+  min-height: 3.15rem;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: 2px solid var(--purple-deep);
+}
+.btn-on-yellow-alt:hover {
+  background: var(--purple-soft);
+  color: var(--purple-deep);
+}
+.phanphy-wrap {
+  flex: 0 0 10rem;
+  width: 10rem;
+  margin: 0 0.4rem -1.15rem 0;
+  line-height: 0;
+  pointer-events: none;
+}
+.phanphy-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 .btn-on-purple {
   background: #fff;
@@ -690,6 +728,8 @@ h3 {
   .module-grid { grid-template-columns: 1fr; }
   .brand-wordmark { max-width: 8.1rem; }
   .header-cta.btn-sm { min-height: 2.35rem; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
+  .instagram-box { padding-right: 0.15rem; }
+  .phanphy-wrap { flex-basis: 7.4rem; width: 7.4rem; margin-bottom: -0.85rem; }
 }
 
 
@@ -697,7 +737,9 @@ h3 {
   .hero-actions { flex-direction: column; }
   .hero-actions .btn { width: 100%; }
   .donate-box .btn,
-  .instagram-box .btn,
   .download-action .btn { width: 100%; }
+  .instagram-actions { flex-direction: column; align-items: stretch; }
+  .instagram-actions .btn { width: 100%; }
+  .phanphy-wrap { flex-basis: 6.6rem; width: 6.6rem; }
 }
 .gap-bottom { margin: 0 0 1.5rem; }
