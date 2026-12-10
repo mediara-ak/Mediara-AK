@@ -503,6 +503,50 @@ h3 {
 }
 .reqs li { padding: 0.15rem 0; }
 .reqs strong { color: var(--ink); font-weight: 600; }
+/* Aviso antes de descargar: cédula o constancia de estudios */
+.pre-download-notice {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin: 1.5rem 0 0;
+  padding: 1.15rem 1.3rem 1.25rem;
+  background: #fdf5df;
+  border: 1.5px solid var(--gold-deep);
+  border-left: 6px solid var(--gold-deep);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.pre-download-notice-icon {
+  flex: 0 0 auto;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--gold-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.pre-download-notice-icon svg { width: 1.45rem; height: 1.45rem; }
+.pre-download-notice-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.08rem;
+  line-height: 1.35;
+  color: var(--ink) !important;
+  margin: 0 0 0.45rem !important;
+}
+.pre-download-notice-body p {
+  margin: 0 !important;
+  color: var(--ink) !important;
+  font-size: 0.99rem;
+}
+.pre-download-notice-body p + p { margin-top: 0.5rem !important; }
+.pre-download-notice-body strong { font-weight: 700; color: var(--purple-deep); }
+@media (max-width: 480px) {
+  .pre-download-notice { flex-direction: column; gap: 0.7rem; padding: 1rem 1.05rem 1.1rem; }
+}
+
 .download-action { text-align: center; margin: 1.35rem 0 0; }
 .download-action .btn {
   min-height: 3.15rem;
