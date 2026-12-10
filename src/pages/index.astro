@@ -275,29 +275,31 @@ const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
       </div>
     </section>
 
-    <section class="section" id="principios" aria-labelledby="t-pri">
+    <section class="section privacy-section" id="privacidad" aria-labelledby="t-priv">
       <div class="container">
-        <div class="section-intro">
-          <p class="eyebrow">Cómo está pensado</p>
-          <h2 id="t-pri">Principios del programa</h2>
-          <p>Tres definiciones metodológicas y técnicas que rigen la estructura del expediente.</p>
-        </div>
-        <div class="principle-grid">
-          <article class="card">
-            <p class="card-label">Expediente</p>
-            <h3>Registra usuarios, no pacientes</h3>
-            <p>En el programa se habla de «usuario». El expediente se registra a nombre de un usuario, no de un paciente.</p>
-          </article>
-          <article class="card">
-            <p class="card-label">Alcance</p>
-            <h3>No formula diagnósticos</h3>
-            <p>El programa no formula diagnósticos. Organiza el análisis contingencial; no etiqueta a la persona.</p>
-          </article>
-          <article class="card">
-            <p class="card-label">Privacidad</p>
-            <h3>Datos cifrados en tu computadora</h3>
-            <p>Los datos se quedan en tu computadora y se guardan cifrados. Esta página no recoge información del expediente.</p>
-          </article>
+        <div class="privacy-panel">
+          <div class="privacy-head">
+            <span class="privacy-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+            </span>
+            <p class="eyebrow">Privacidad</p>
+            <h2 id="t-priv">Datos cifrados en tu computadora</h2>
+            <p class="privacy-lead">Lo que registras de tus usuarios es tuyo y se queda contigo. Mediara AK trabaja completo en tu equipo.</p>
+          </div>
+          <div class="privacy-grid">
+            <article class="privacy-item">
+              <h3>Todo se queda en tu computadora</h3>
+              <p>Los expedientes, las notas y los análisis se guardan cifrados de forma local, en tu propio equipo.</p>
+            </article>
+            <article class="privacy-item">
+              <h3>Sin nube</h3>
+              <p>No se utiliza ninguna nube. Los datos de tus usuarios nunca salen de tu computadora.</p>
+            </article>
+            <article class="privacy-item">
+              <h3>Sin inteligencia artificial</h3>
+              <p>No se utilizan inteligencias artificiales: ni para leer expedientes ni para redactar notas o análisis.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
